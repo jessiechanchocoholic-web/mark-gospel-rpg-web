@@ -6,4 +6,6 @@
 
 - 唔放任何原始碼，亦唔放未批嘅遊戲檔。
 - 唔設 Actions／CI 自動部署。
-- GitHub Pages 暫時未開。等第一個成品經 QA、安全審核同 Jessie 親批後，先由部署 Bot 放入本 repo 並開 Pages。
+- GitHub Pages 已按 2026-12-02 Jessie 親口批（t364s1860）開設。試玩：https://jessiechanchocoholic-web.github.io/mark-gospel-rpg-web/
+
+**本版**：來源 `mark-gospel-rpg` commit `6b5e19031181169f1b9e36835da52246c61c30e9`（合併 PR #1，內容 head `8817386f95e8da4263793605be4b12e70ae81559`），匯出日期 2026-12-02（東京時間／UTC+9）。Godot 4.7.2-stable 單執行緒 Web export。
