@@ -8,4 +8,4 @@
 - 唔設 Actions／CI 自動部署。
 - GitHub Pages 已按 2026-12-02 Jessie 親口批（t364s1860）開設。試玩：https://jessiechanchocoholic-web.github.io/mark-gospel-rpg-web/
 
-**本版**：來源 `mark-gospel-rpg` commit `0623ca0ba3efe9a9484cdeb048bf168f14bd32db`（squash merge PR #2，M3 美術），匯出日期 2026-12-02（東京時間／UTC+9）。Godot 4.7.2-stable 單執行緒 Web export。
+**本版**：來源 `mark-gospel-rpg` commit `c8e99ac7ad4c9122a481c64e12f36358ffc2d9f9`（squash merge PR #4，C2），匯出日期 2026-12-03（香港時間／UTC+8）。Godot 4.7.2-stable 單執行緒 Web export。
